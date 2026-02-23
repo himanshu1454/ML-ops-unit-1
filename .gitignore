@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS settings
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# ML models and large data
+models/*.pkl
+models/*.joblib
+data/*.csv
+!data/iris.csv  # Keep the sample dataset for demonstration
